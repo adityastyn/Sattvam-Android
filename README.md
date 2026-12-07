@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src=".github/assets/stack.svg" alt="Kotlin · Jetpack Compose · Material 3 · Gradle" height="36">
+  <img src=".github/assets/stack.svg" alt="Kotlin · Jetpack Compose · YOLOv8 · FastAPI · MongoDB" height="36">
 </p>
 
 <p align="center">
-  <b>Sattvam Android</b> — Native Android client (Kotlin, Jetpack Compose) for Sattvam, a construction-waste management assistant.
+  <b>Sattvam Android</b> — Native Android client (Kotlin, Jetpack Compose) for Sattvam, a computer-vision assistant that identifies construction waste with YOLOv8 and LLM verification.
   <br><br>
   <a href="https://adityastyn-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/adityastyn"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/aditya-satyanarayanan"><b>LinkedIn</b></a>
 </p>
